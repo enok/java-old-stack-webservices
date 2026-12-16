@@ -34,7 +34,7 @@
 
     <spring.version>4.3.30.RELEASE</spring.version>
     <log4j.version>1.2.17</log4j.version>
-    <junit.version>4.12</junit.version>
+    <junit.version>4.13.1</junit.version>
     <jaxb.api.version>2.2.11</jaxb.api.version>
     <jaxb.impl.version>2.2.11</jaxb.impl.version>
     <jaxb2.plugin.version>2.3.1</jaxb2.plugin.version>
